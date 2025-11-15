@@ -1,0 +1,546 @@
+@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+    text-decoration: none;
+}
+
+html ::-webkit-scrollbar {
+    width: 15px;
+}
+
+html ::-webkit-scrollbar-thumb {
+    border-radius: 0px;
+    height: 60px;
+    background: #c1dfc4;
+}
+
+html ::-webkit-scrollbar-track {
+    background: #ededed;
+}
+
+body {
+    background-color: #003f91;
+    height: 100vh;
+}
+
+nav {
+    background-image: linear-gradient(to top, #c1dfc4 0%, #deecdd 100%);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 3;
+}
+
+nav .logo {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: bold;
+    font-size: 2.6rem;
+    color: #003F91;
+    cursor: pointer;
+    text-transform: none;
+}
+
+.navbar {
+    position: relative;
+    height: 60px;
+    width: 400px;
+    background: white;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 53px;
+}
+
+.navbar ul {
+    position: relative;
+    display: flex;
+}
+
+.navbar ul li {
+    position: relative;
+    list-style-type: none;
+}
+
+.navbar ul li a {
+    position: relative;
+    height: 120px;
+    width: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar ul li a i {
+    color: #003F91;
+    font-size: 38px;
+    position: absolute;
+}
+
+.activeIcon {
+    opacity: 0;
+    transition: all 0.2s ease;
+    transition-delay: 0.2;
+}
+
+.navbar ul li.active-list a i {
+    opacity: 1;
+}
+
+.logo a:visited {
+    color: #003f91;
+} 
+
+.banner {
+    display: flex;
+    justify-content: center;
+    margin-left: 150px;
+    margin-right: 150px;
+    height: 100vh;
+    align-items: center;
+    
+}
+
+.titulo {
+    width: 1000px;
+}
+
+.titulo h1 {
+    font-size: 90px;
+    font-weight: 500;
+    color: white;
+    font-weight: 600;
+}
+
+.titulo span {
+    font-size: 70px;
+    color: #5da9e9;
+    line-height: 45px;
+    display: flex;
+    font-weight: 400;
+}
+
+.titulo p {
+    font-size: 20px;
+    color: white;
+    font-weight: 400;
+}
+
+.banner #logo-rocket {
+    position: absolute;
+    left: 700px;
+    margin-bottom: 260px;
+    z-index: 2;
+}
+
+.profile img {
+    width: 356px;
+    height: 300px;
+    object-fit: cover;  
+    border-radius: 24% 76% 32% 68% / 75% 45% 55% 25%;
+    background-image: linear-gradient(to top, #c1dfc4 0%, #deecdd 100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.profile img:hover {
+    animation: scaleDelayed 1s ease-in-out;
+}
+
+@keyframes scaleDelayed {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.indicator {
+    position: absolute;
+    bottom: -15px;
+    left: 34px;
+    width: 25px;
+    height: 50px;
+    background-color: #003F91;
+    border-radius: 50%;
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.indicator::before {
+    content: "";
+    position: absolute;
+    left: -15px;
+    bottom: 30%;
+    height: -15px;
+    width: 30px;
+    background: white;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 10px 0 #003F91;
+}
+
+.indicator::after {
+    content: "";
+    position: absolute;
+    right: -15px;
+    bottom: 30%;
+    height: -15px;
+    width: 30px;
+    background: white;
+    border-bottom-left-radius: 20px;
+    box-shadow: 0 10px 0 #003F91;
+}
+
+.sobre {
+    margin-top: 50px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    color: white;
+    height: 100vh;
+    justify-content: center;
+}
+
+.sobre p {
+    margin-top: 20px;
+    line-height: 30px;
+    color: #c1dfc4;
+    font-weight: 400;
+}
+
+.sobre-conteudo h1 {
+    font-size: 2.5rem;
+}
+
+.sobre-conteudo p {
+    font-size: 1.2rem;
+}
+
+.sobre .sobre-conteudo {
+    width: 60%;
+}
+
+.container h1 {
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+    font-size: 2.5rem;
+}
+
+#topo {
+    position: relative; /* Muito importante para a seta posicionar dentro do banner */
+}
+
+.container-seta {
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%) rotate(89deg);
+    width: 40px;
+    height: auto;
+    cursor: pointer;
+    animation: bounce 1.5s infinite ease-in-out;
+}
+
+@keyframes bounce {
+    0%   { transform: translateX(-50%) translateY(0) rotate(89deg); }
+    50%  { transform: translateX(-50%) translateY(-20px) rotate(89deg); }
+    100% { transform: translateX(-50%) translateY(0) rotate(89deg); }
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    gap: 40px;
+}
+
+.cards .item {
+    width: 140px;
+    height: 160px;
+    background: linear-gradient(135deg, #c1dfc4, #deecdd);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border-top-left-radius: 2.5rem;
+}
+
+.cards .item:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+.cards .item p {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    color: #003F91;
+}
+
+.cards .item svg {
+    width: 50px;
+    height: 70px;
+}
+
+.cards .item svg path {
+    fill: #003F91;
+}
+
+.logo-postman {
+    margin-top: 10px;
+    width: 50px;
+    height: 70px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center; /* opcional, pra deixar o texto bem alinhado */
+}
+
+.projeto {
+    padding: 10px;
+    height: 100vh;
+}
+
+.projeto h1 {
+    color: white;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.projeto h2 {
+    font-weight: 700;
+    font-size: 2.0em;
+    color: #5da9e9;
+    position: relative;
+    display: block;
+    height: 60px;
+    margin-left: 240px;
+}
+
+.projeto h2::after {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 9%;
+    height: 0.3rem;
+    margin-top: 0.2rem;
+    background-color: white;
+    border-radius: 2rem;
+}
+
+
+.projetos-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.projetos-container button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.projetos-container button:hover {
+    transform: scale(1.05);
+}
+
+.projetos-container img {
+    width: 300px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Modal Styls */
+.jw-modal {
+    /* os modais são ocultados por padrão */
+    display: none;
+
+    /* contêiner modal fixo em tela inteira */
+    position: fixed;
+    inset: 0;
+
+    /* fundo preto semitransparente exposto pelo preenchimento */
+    padding: 40px;
+
+    /* permite rolagem para modais altos */
+    overflow: auto;
+}
+
+.jw-modal.open {
+    display: block;
+}
+
+.jw-modal-body {
+    /*position: relative; /* necessário para posicionar o botão dentro */
+    padding: 20px;
+    background: #003d80;
+    border-radius: 8px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    position: relative; 
+    flex-direction: column;
+}
+
+.highlights h2 {
+    color: white;
+}
+
+.jw-modal-body h1 {
+    color: white;
+}
+
+.jw-modal-body p {
+    color: white;
+}
+
+.button-area {
+    display: flex;
+    align-items: revert;
+    position: absolute;
+    width: 19px;
+    right: 8px;
+    top: -0.9px;
+}
+
+.modal-video {
+    display: flex;
+    align-items: center;
+}
+
+.modal-video iframe {
+    padding: 20px;
+    width: 43%;
+}
+
+.corpo-tech-utilizadas {
+    width: 50%;
+}
+
+.texto-corpo-tech p {
+    margin-top: 15px;
+    justify-content: start;
+}
+
+.modal-text {
+    height: 100%;
+}
+
+body.jw-modal-open {
+    /* o estouro do corpo é ocultado para ocultar a barra de rolagem principal quando a janela modal estiver aberta */
+    overflow: hidden;
+}
+
+/* Botão "X" no canto superior direito */
+.jw-modal-body .close-button {
+    background: none;
+    border: none;
+    font-size: 34px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.jw-modal-body .close-button:hover {
+    color: #003d80; /* azul mais escuro no hover */
+}
+
+.modal-1 {
+    width: 400px;
+    height: 200px;
+}
+
+.contatos {
+    padding: 40px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.contatos h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.contato-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: linear-gradient(135deg, #c1dfc4, #deecdd);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease-out;
+}
+
+.contato-card.reveal {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.contato-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+.contato-card img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+.contato-card:hover img {
+    transform: scale(1.1);
+}
+
+.info h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #003d80;
+}
+
+.info p {
+    margin: 0;
+    font-size: 1rem;
+    color: #777;
+}
